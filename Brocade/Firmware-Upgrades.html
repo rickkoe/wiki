@@ -2,7 +2,7 @@
 title: Brocade Firmware Upgrades
 description: 
 published: true
-date: 2025-03-06T00:02:33.774Z
+date: 2026-04-20T19:31:10.085Z
 tags: brocade, firmware
 editor: ckeditor
 dateCreated: 2024-11-08T02:55:09.132Z
@@ -16,8 +16,10 @@ dateCreated: 2024-11-08T02:55:09.132Z
   <li>Extract the .zip file and place in FTP server directory</li>
   <li>Download the TrueFOS License from the appropriate support vendor</li>
   <li>Copy the TrueFOS License to the FTP server and install with a command like this<br><code>license --install -h 10.10.10.10 -t scp -u admin -f /home/admin/licenses/1729215840332_LID_10_00_D8_33_24_18_92.xml</code></li>
-  <li>Once the license is installed, start the code upgrade with the following command:<br><code>firmwaredownload</code></li>
-  <li>Follow the promps on firmwaredownload to enter:<ol>
+  <li>Once the license is installed, backup the current config<br><code>configupload</code></li>
+  <li>Follow the prompts for backing up.&nbsp;</li>
+  <li>When backup is complete, start the code upgrade with the following command:<br><code>firmwaredownload</code></li>
+  <li>Follow the prompts on firmwaredownload to enter:<ol>
       <li>Server Name or IP Address</li>
       <li>User Name</li>
       <li>File Name</li>
