@@ -2,7 +2,7 @@
 title: ESE and SGC Sizer in CSM
 description: 
 published: true
-date: 2025-07-01T21:18:25.066Z
+date: 2026-08-05T20:53:16.645Z
 tags: csm
 editor: ckeditor
 dateCreated: 2025-01-23T17:00:32.633Z
@@ -12,13 +12,14 @@ dateCreated: 2025-01-23T17:00:32.633Z
 <ul>
   <li><a href="https://www.ibm.com/support/pages/node/6372180">DS8000 Safeguarded Copy and Extent Space Efficient (ESE) FlashCopy® capacity sizing by using the CSM ESESizer or SGCSizer functionality</a></li>
   <li><a href="https://www.ibm.com/docs/en/csm/6.3.13?topic=administering-calculating-server-memory-requirements">Setting the Java heap size</a></li>
+  <li>SGCSizer = CSM 6.3.9+ &amp; DS8900 microcode release 9.4+</li>
 </ul>
 <p>&nbsp;</p>
 <h1>Calculating CSM Memory Requirements (ESESizer)</h1>
 <ul>
   <li>Sizing is not required for SGCsizer</li>
   <li>Default heap size: 1280MB</li>
-  <li>java heap location(Xmxm parm in jvm.options file) &nbsp;&nbsp;<ul>
+  <li>java heap location(Xmxm parm in jvm.options file)<ul>
       <li>window- install dir/liberty/wlp/usr/servers/csmServer/jvm.options</li>
       <li><i>zOS - path_prefix</i>/opt/IBM/CSM/wlp/usr/server/csmServer/jvm.options</li>
     </ul>
@@ -31,8 +32,8 @@ dateCreated: 2025-01-23T17:00:32.633Z
   </li>
   <li>Calculation for estimation of Optimal heap size - device memory usage (Mb) = Number of devices * 66<ul>
       <li>Nonsession processing = 512 MB (required) ------------ &gt; <mark class="marker-yellow">512 MB&nbsp;</mark></li>
-      <li>Non-safeguarded Copy sessions = 256 MB / 25,000 pairs (# of pairs/copy sets times the # of role pairs in the session) &nbsp;------ &gt; &nbsp;15000 vols x 3 roles = 45000&nbsp;<ul>
-          <li>need <mark class="marker-yellow">512 MB</mark> to cover non-sgc sessions &nbsp;</li>
+      <li>Non-safeguarded Copy sessions = 256 MB / 25,000 pairs (# of pairs/copy sets times the # of role pairs in the session) &nbsp;------ &gt; &nbsp;15000 vols x 3 roles = 45000<ul>
+          <li>need <mark class="marker-yellow">512 MB</mark> to cover non-sgc sessions</li>
         </ul>
       </li>
       <li>Safeguarded Copy sessions = <i>(# of volumes) &nbsp;x &nbsp;(# of backups “ie - retention”) &nbsp;x </i>.8 KB &nbsp;<i> ---- &gt; 2000vols &amp; 250 bckups - &nbsp;2000 x 250 x .8 = <mark class="marker-yellow">400 MB</mark></i></li>
