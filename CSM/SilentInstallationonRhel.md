@@ -2,7 +2,7 @@
 title: CSM Install on Rhel (Silent)
 description: 
 published: true
-date: 2026-10-12T20:54:47.350Z
+date: 2026-10-12T20:59:32.581Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-12T18:13:56.818Z
@@ -58,14 +58,14 @@ dateCreated: 2026-10-12T18:13:56.818Z
 
 ## 10. Edit Silent Installation Properties File
 Edit the "silent_CSMInstall.properties" file.
+ License Accptance is the only that is required. 
 
 Configure the following parms where applicable:
-- License Acceptance. (LICENSE_ACCEPTED=true)
-	- REQUIRED
+- License Acceptance: LICENSE_ACCEPTED=true
 - Port Definitions
 - Install location 
 - Default User and Password
-
+ 
 
 ## 11. Install IBM Copy Services Manager
 Execute the silent installation command:
@@ -99,7 +99,11 @@ When the javaoptions.properties property file specifies the JAVA_OPTIONS paramet
 
 > **repcli.properties file**
 The repcli.properties file contains the server and port information that is used to communicate with the Copy Services Manager server and the command-line interface.
-
+Path:
+install dir\liberty\wlp\usr\servers\csmServer\properties
+path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/properties directory on z/OS.
 
 > **rmserver.properties file**
 The rmserver.properties file contains various configuration settings for Copy Services Manager server.
+*install dir\liberty\wlp\usr\servers\csmServer\properties*
+*path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/properties directory on z/OS.*
