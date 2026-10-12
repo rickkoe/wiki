@@ -2,7 +2,7 @@
 title: CSM Install on Rhel (Silent)
 description: 
 published: true
-date: 2026-10-12T21:29:01.685Z
+date: 2026-10-12T21:33:06.233Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-12T18:13:56.818Z
@@ -86,7 +86,7 @@ CSM config files and descriptions
 > **bootstrap.properties file**
 Two bootstrap.properties files contain the configuration attributes for the Copy Services Manager   servers. 
 One bootstrap properties file sets the configuration for the management server and another for the authentication server.
-Path:
+==================================================================================================
 	Management server: *`install_dir\liberty\wlp\usr\servers\csmServer\bootstrap.properties`*
 	Authentication server: *`install_dir\liberty\wlp\usr\servers\csmAuth\bootstrap.properties`*
   
@@ -96,31 +96,31 @@ Path:
 
 > **csmConnections.properties file**
 The csmConnections.properties file contains configuration information about Copy Services Manager graphical user interface (GUI) and management server connection information.
-Path:
+==================================================================================================
  *`install dir\liberty\wlp\usr\servers\csmServer\properties`*
  *`path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/properties directory on z/OS`.*
  
 > **diagnostics.properties file**
 The diagnostics.properties file contains configuration information about Copy Services Manager log packages.
-Path:
-*install dir\liberty\wlp\usr\servers\csmServer\properties*
-*path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/properties directory on z/OS.*
+==================================================================================================
+*`install dir\liberty\wlp\usr\servers\csmServer\properties`*
+*`path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/properties directory on z/OS.`*
 
 > **javaoptions.properties file**
 The javaoptions.properties file contains the information that is used by the Copy Services Manager CLI for Java runtime.
 When the javaoptions.properties property file specifies the JAVA_OPTIONS parameter, Copy Services Manager uses those options when starting Java for the CLI.
-Path: 
-*install dir\CLI*
-*path_prefix/opt/IBM/CSM/CLI directory for z/OS.*
+==================================================================================================
+*`install dir\CLI`*
+*`path_prefix/opt/IBM/CSM/CLI directory for z/OS.`*
 
 > **repcli.properties file**
 The repcli.properties file contains the server and port information that is used to communicate with the Copy Services Manager server and the command-line interface.
-Path:
-*install dir\CLI*
-*path_prefix/opt/IBM/CSM/CLI directory for z/OS.*
+==================================================================================================
+*`install dir\CLI`*
+*`path_prefix/opt/IBM/CSM/CLI directory for z/OS.`*
 
 > **rmserver.properties file**
 The rmserver.properties file contains various configuration settings for Copy Services Manager server.
-Path:
-*install dir\liberty\wlp\usr\servers\csmServer\properties*
-*path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/properties directory on z/OS.*
+==================================================================================================
+*`install dir\liberty\wlp\usr\servers\csmServer\properties`*
+`*path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/properties directory on z/OS.`*
