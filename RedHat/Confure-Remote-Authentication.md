@@ -2,7 +2,7 @@
 title: Configuring Remote Authentication
 description: RHEL LDAP 
 published: true
-date: 2026-10-12T22:01:34.341Z
+date: 2026-10-12T22:02:25.121Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-12T21:59:44.483Z
@@ -25,8 +25,7 @@ This runbook combines all Linux-side and Active Directory-side implementation st
 Example:
 
 esilabs.com
-└── ESIComputers
-    └── GKLM Servers
+└── ESIComputers ──> GKLM Servers
 
 4. Verify the target computer object location using the Canonical Name property.
 5. Create or identify a dedicated join account (binduser).
