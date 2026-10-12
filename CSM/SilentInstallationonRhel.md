@@ -2,7 +2,7 @@
 title: CSM Install on Rhel (Silent)
 description: 
 published: true
-date: 2026-10-12T22:11:36.584Z
+date: 2026-10-12T22:13:15.125Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-12T18:13:56.818Z
@@ -71,7 +71,7 @@ Configure the following parms where applicable:
 ## 11. Install IBM Copy Services Manager
 Execute the silent installation command:
 - root user is assumed and if not su to elevated rights
-  - if using remote authentication setup before installation. See "/RedHat/Confure-Remote-Authentication"
+  - if using remote authentication setup before installation. See [RedHat/Confure-Remote-Authentication](/RedHat/Confure-Remote-Authentication).
 
 `./csm-setup-6.3.18.2-linux-x86_64.bin -i silent -f silent_CSMInstall.properties`
 
