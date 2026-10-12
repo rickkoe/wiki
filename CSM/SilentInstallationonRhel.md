@@ -2,7 +2,7 @@
 title: CSM Install on Rhel (Silent)
 description: 
 published: true
-date: 2026-10-12T21:27:30.755Z
+date: 2026-10-12T21:29:01.685Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-12T18:13:56.818Z
@@ -87,18 +87,18 @@ CSM config files and descriptions
 Two bootstrap.properties files contain the configuration attributes for the Copy Services Manager   servers. 
 One bootstrap properties file sets the configuration for the management server and another for the authentication server.
 Path:
-	Management server: *install_dir\liberty\wlp\usr\servers\csmServer\bootstrap.properties*
-	Authentication server: *install_dir\liberty\wlp\usr\servers\csmAuth\bootstrap.properties*
+	Management server: *`install_dir\liberty\wlp\usr\servers\csmServer\bootstrap.properties`*
+	Authentication server: *`install_dir\liberty\wlp\usr\servers\csmAuth\bootstrap.properties`*
   
 	Bootstrap.properties file on z/OS systems:
-  Management server: *path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/bootstrap.properties*
-	Authentication server: *path_prefix/opt/IBM/CSM/wlp/usr/servers/csmAuth/bootstrap.properties*
+  Management server: *`path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/bootstrap.properties`*
+	Authentication server: *`path_prefix/opt/IBM/CSM/wlp/usr/servers/csmAuth/bootstrap.properties`*
 
 > **csmConnections.properties file**
 The csmConnections.properties file contains configuration information about Copy Services Manager graphical user interface (GUI) and management server connection information.
 Path:
- *install dir\liberty\wlp\usr\servers\csmServer\properties*
- *path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/properties directory on z/OS.*
+ *`install dir\liberty\wlp\usr\servers\csmServer\properties`*
+ *`path_prefix/opt/IBM/CSM/wlp/usr/servers/csmServer/properties directory on z/OS`.*
  
 > **diagnostics.properties file**
 The diagnostics.properties file contains configuration information about Copy Services Manager log packages.
