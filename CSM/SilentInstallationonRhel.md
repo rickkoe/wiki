@@ -2,7 +2,7 @@
 title: CSM Install on Rhel (Silent)
 description: 
 published: true
-date: 2026-10-12T18:45:46.312Z
+date: 2026-10-12T20:54:47.350Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-12T18:13:56.818Z
@@ -57,20 +57,15 @@ dateCreated: 2026-10-12T18:13:56.818Z
 - Adjust ownership and permissions as needed.
 
 ## 10. Edit Silent Installation Properties File
-Edit the following file:
+Edit the "silent_CSMInstall.properties" file.
 
-```text
-silent_CSMInstall.properties
-```
+Configure the following parms where applicable:
+- License Acceptance. (LICENSE_ACCEPTED=true)
+	- REQUIRED
+- Port Definitions
+- Install location 
+- Default User and Password
 
-Configure:
-- Ports
-- Default user and password
-- Set:
-
-```text
-LICENSE_ACCEPTED=true
-```
 
 ## 11. Install IBM Copy Services Manager
 Execute the silent installation command:
