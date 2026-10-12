@@ -2,7 +2,7 @@
 title: RedHat Cheat Sheet
 description: 
 published: true
-date: 2026-10-12T18:02:47.151Z
+date: 2026-10-12T18:04:14.149Z
 tags: redhat
 editor: markdown
 dateCreated: 2025-04-03T15:23:01.472Z
@@ -162,6 +162,7 @@ ESC    Command mode
 :q!    Quit without saving
 /word  Search
 n      Next occurrence
+g      Insert line
 ```
 
 ## Common Ports
