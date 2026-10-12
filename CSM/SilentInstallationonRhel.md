@@ -2,7 +2,7 @@
 title: CSM Install on Rhel (Silent)
 description: 
 published: true
-date: 2026-10-12T18:38:17.089Z
+date: 2026-10-12T18:42:05.532Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-12T18:13:56.818Z
@@ -86,8 +86,9 @@ Execute the silent installation command:
 - Access the GUI and validate login.
 
 ## Config Files
-CSM config files and description
+CSM config files and descriptions
 
-```text
-**bootstrap.properties file**
-  Two bootstrap.properties files contain the configuration attributes for the Copy Services Manager   servers. One bootstrap properties file sets the configuration for the management server and         another for the authentication server.
+> **bootstrap.properties file**
+{.is-info}
+Two bootstrap.properties files contain the configuration attributes for the Copy Services Manager   servers. One bootstrap properties file sets the configuration for the management server and         another for the authentication server.
+  
