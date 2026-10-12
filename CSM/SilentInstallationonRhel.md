@@ -2,7 +2,7 @@
 title: CSM Install on Rhel (Silent)
 description: 
 published: true
-date: 2026-10-12T21:15:48.015Z
+date: 2026-10-12T21:27:30.755Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-12T18:13:56.818Z
@@ -11,16 +11,16 @@ dateCreated: 2026-10-12T18:13:56.818Z
 # IBM Copy Services Manager (CSM) Silent Installation Procedure
 
 ## 1. Size Server Resources
-- Size server memory and CPU according to IBM Copy Services Manager requirements.
+- Size Host memory and CPU according to IBM Copy Services Manager requirements.
 
 ## 2. Obtain Software and License
-- Obtain the latest IBM Copy Services Manager version.
-- Obtain the appropriate license.
+- Obtain the latest IBM Copy Services Manager installation package.
+- Obtain the license key. 
   - If upgrading, export the existing license from the current deployment if available.
   - Otherwise, obtain the license from IBM Passport Advantage.
 
-## 3. Determine Port Usage
-- Confirm whether default ports will be used.
+## 3. Determine CSM connection ports 
+- Confirm whether default ports will be used or note changes. 
 
 ### Default Ports
 - **9559** - Browser access to the GUI
@@ -32,33 +32,34 @@ dateCreated: 2026-10-12T18:13:56.818Z
 - **162 or custom port (1-65535)** - SNMP (if used)
 
 ## 4. Configure Network Settings
-- Set hostname.
-- Set IP address.
-- Configure DNS.
+- Set server hostname
+- Set server IP address
+- Ser server DNS 
 
 ## 5. Validate Hostname and DNS
-- Verify hostname configuration using `hostnamectl`.
-- Confirm DNS resolution is functioning correctly.
+- Verify hostname configuration using `hostnamectl` cmd
+	- Confirm DNS resolution is functioning correctl. 
 
-## 6. Configure Firewall
-- Open required internal firewall ports.
+## 6. Configure Firewall-cmd
+- Open required firewall ports for communication. These should match step 3 above. 
 - Validate connectivity.
 
 ## 7. Register the Operating System
-- Register the system.
-- Install Kerberos utilities (`kinit`) if required.
+- Register OS 
+- Install Kerberos utilities (`kinit`) if required. 
+		- Used for remote authentication
 
 ## 8. Upload Installation Files
-- Upload the CSM installation `.tar` file to the server.
-- Extract the archive.
+- Upload the CSM installation package file to the server.
+- Extract package to `/home/Install/IBM`
 
 ## 9. Verify Permissions
 - Check folder and file permissions.
 - Adjust ownership and permissions as needed.
 
 ## 10. Edit Silent Installation Properties File
-Edit the "silent_CSMInstall.properties" file.
- License Accptance is the only that is required. 
+Edit the `silent_CSMInstall.properties` file.
+ - *License Accptance is the only parameter required.*
 
 Configure the following parms where applicable:
 - License Acceptance: LICENSE_ACCEPTED=true
@@ -70,9 +71,8 @@ Configure the following parms where applicable:
 ## 11. Install IBM Copy Services Manager
 Execute the silent installation command:
 
-```bash
-./csm-setup-6.3.18.2-linux-x86_64.bin -i silent -f silent_CSMInstall.properties
-```
+`./csm-setup-6.3.18.2-linux-x86_64.bin -i silent -f silent_CSMInstall.properties`
+
 
 ## 12. Complete Installation
 - Wait for the installation to complete.
