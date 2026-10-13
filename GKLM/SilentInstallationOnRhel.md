@@ -2,7 +2,7 @@
 title: GKLM Silent Installation on Rhel
 description: 
 published: true
-date: 2026-10-13T15:51:48.850Z
+date: 2026-10-13T15:52:39.190Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-13T15:33:43.806Z
@@ -56,7 +56,7 @@ ksh --version
 
 ## 3. Configure SELinux
 
-**On Linux OS, SELinux must be disabled & umask set 022 for gklm installaion*
+**On Linux OS, SELinux must be disabled & umask set 022 for gklm installation*
 
 Verify current SELinux status:
 
