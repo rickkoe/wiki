@@ -2,7 +2,7 @@
 title: GKLM Silent Installation on Rhel
 description: 
 published: true
-date: 2026-10-13T15:33:43.806Z
+date: 2026-10-13T15:39:22.933Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-13T15:33:43.806Z
@@ -12,7 +12,7 @@ dateCreated: 2026-10-13T15:33:43.806Z
 
 ## Overview
 
-This document provides a streamlined procedure for installing IBM Guardium Key Lifecycle Manager (GKLM) on Red Hat Enterprise Linux (RHEL) using a silent installation method.
+This document provides a streamlined procedure for installing IBM Guardium Key Lifecycle Manager (GKLM) on Red Hat Enterprise Linux (RHEL) using a silent installation method. Procedures where created based of GKLM ver.5.1.0.0
 
 ---
 
@@ -32,7 +32,7 @@ Provide the appropriate Red Hat username and password when prompted.
 
 ## 2. Install Korn Shell (ksh)
 
-GKLM installation utilities require ksh.
+**GKLM installation utilities require ksh.*
 
 Verify if ksh is installed:
 
@@ -55,6 +55,8 @@ ksh --version
 ---
 
 ## 3. Configure SELinux
+
+**On Linux OS, SELinux must be disabled for installation (umask=022)*
 
 Verify current SELinux status:
 
