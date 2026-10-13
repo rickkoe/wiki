@@ -2,7 +2,7 @@
 title: GKLM Silent Installation on Rhel
 description: 
 published: true
-date: 2026-10-13T15:52:39.190Z
+date: 2026-10-13T15:55:43.698Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-13T15:33:43.806Z
@@ -413,6 +413,7 @@ https://<hostname>:9443
 ## 15. Upload Health Check Script
 
 Transfer the health check utility to the GKLM server.
+[gklm_health_check.sh](/gklm_health_check.sh)
 
 Example:
 
