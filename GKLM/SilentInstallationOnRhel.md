@@ -2,7 +2,7 @@
 title: GKLM Silent Installation on Rhel
 description: 
 published: true
-date: 2026-10-13T15:39:22.933Z
+date: 2026-10-13T15:49:54.249Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-13T15:33:43.806Z
@@ -56,7 +56,7 @@ ksh --version
 
 ## 3. Configure SELinux
 
-**On Linux OS, SELinux must be disabled for installation (umask=022)*
+**On Linux OS, SELinux must be disabled & umask set 022 for gklm installaion*
 
 Verify current SELinux status:
 
@@ -64,7 +64,7 @@ Verify current SELinux status:
 getenforce
 ```
 
-If required for installation, place SELinux in Permissive mode:
+If required for installation, change enforce to Permissive mode:
 
 ```bash
 setenforce 0
@@ -81,6 +81,13 @@ Expected output:
 ```text
 Permissive
 ```
+
+To make "Permissive" persistent across reboots edit:
+```text
+/etc/selinux/config & set SELINUX to permissive
+ Ex. SELINUX=permissive
+```
+Reboot OS
 
 > Note: Consult current GKLM documentation to determine whether SELinux Permissive mode is required for your version.
 
