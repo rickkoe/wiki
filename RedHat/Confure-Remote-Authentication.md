@@ -2,7 +2,7 @@
 title: Configuring Remote Authentication
 description: RHEL LDAP 
 published: true
-date: 2026-10-12T22:06:42.648Z
+date: 2026-10-13T16:49:28.115Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-12T21:59:44.483Z
@@ -11,7 +11,7 @@ dateCreated: 2026-10-12T21:59:44.483Z
 # RHEL 9 Active Directory Remote Authentication 
 ## Purpose
 
-This runbook combines all Linux-side and Active Directory-side implementation steps, troubleshooting activities, lessons learned, validation procedures, and delegated permissions requirements discovered during the successful integrations of GKLM02-HA and rhel-gklm02 into the ESILABS Active Directory domain.
+This runbook combines all Linux-side and Active Directory-side implementation steps, troubleshooting activities, lessons learned, validation procedures, and delegated permissions requirements discovered during the successful integrations of Rhel into the ESILABS Active Directory domain.
 
 ---
 
