@@ -2,7 +2,7 @@
 title: GKLM Silent Installation on Rhel
 description: 
 published: true
-date: 2026-10-13T16:00:20.329Z
+date: 2026-10-13T16:48:34.217Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-13T15:33:43.806Z
@@ -477,3 +477,13 @@ Review the output and remediate any reported issues.
 - [ ] Browser access verified on port 9443
 - [ ] Health check script executed
 - [ ] GKLM services verified operational
+
+# Useful Links
+
+- Microsoft: Join a computer to a domain
+	https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/join-computer-to-domain?source=recommendations&tabs=cmd&pivots=windows-server-2025
+  
+- Microsoft: Active Directory domain join permissions
+https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/active-directory-domain-join-permissions
+
+- Rhel: [Configuring Remote Authentication](/RedHat/Confure-Remote-Authentication)
