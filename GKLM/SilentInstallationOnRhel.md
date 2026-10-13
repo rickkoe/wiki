@@ -2,7 +2,7 @@
 title: GKLM Silent Installation on Rhel
 description: 
 published: true
-date: 2026-10-13T15:49:54.249Z
+date: 2026-10-13T15:51:48.850Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-13T15:33:43.806Z
@@ -87,7 +87,6 @@ To make "Permissive" persistent across reboots edit:
 /etc/selinux/config & set SELINUX to permissive
  Ex. SELINUX=permissive
 ```
-Reboot OS
 
 > Note: Consult current GKLM documentation to determine whether SELinux Permissive mode is required for your version.
 
@@ -118,6 +117,8 @@ Expected output:
 ```text
 0022
 ```
+
+** Reboot OS for above changes to be persistent
 
 ---
 
