@@ -2,7 +2,7 @@
 title: GKLM Backup & Restore Migration Procedure
 description: 
 published: true
-date: 2026-10-15T20:40:22.351Z
+date: 2026-10-15T21:19:00.638Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-15T20:25:53.962Z
@@ -241,6 +241,9 @@ sklmdb50
 ## Step 2 - Copy the Backup File
 
 Copy the migration backup file into the `SKLM_DATA` directory on the target server.
+- 	/opt/IBM/WebSphere/Liberty/products/sklm/data
+-   C:\ProgramFiles\IBM\WebSphere\Liberty\products\sklm\data
+
 
 Example:
 
