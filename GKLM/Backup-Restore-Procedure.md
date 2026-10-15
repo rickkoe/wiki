@@ -2,7 +2,7 @@
 title: GKLM Backup & Restore Migration Procedure
 description: 
 published: true
-date: 2026-10-15T20:25:53.962Z
+date: 2026-10-15T20:30:56.975Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-15T20:25:53.962Z
@@ -22,17 +22,18 @@ Do **not** manually modify the `tklm.encryption.keysize` property.
 
 Use the Master Key REST APIs instead:
 
+View the current master key size.
 ```http
 GET /GKLM/rest/v1/keys
 ```
 
-View the current master key size.
+Change the master key size if necessary. 
 
 ```http
 PUT /GKLM/rest/v1/ckms/masterKey
 ```
 
-Change the master key size if necessary.
+
 
 ---
 
@@ -77,7 +78,7 @@ On the source (old) GKLM server:
 
 ---
 
-## Step 3 - Configure backup.properties
+## Step 3 - Configure *backup.properties*
 
 Edit the file:
 
