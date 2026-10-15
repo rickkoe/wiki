@@ -2,7 +2,7 @@
 title: GKLM Backup & Restore Migration Procedure
 description: 
 published: true
-date: 2026-10-15T21:19:00.638Z
+date: 2026-10-15T21:24:21.276Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-15T20:25:53.962Z
@@ -104,7 +104,7 @@ under the directory where the backup utility is executed.
 
 ---
 
-### Sample backup.properties - Windows (GKLM 5.1)
+### Windows (GKLM 5.1) - Sample backup.properties 
 
 ```properties
 WAS_HOME=C:\\Program Files\\IBM\\WebSphere\\Liberty
@@ -115,7 +115,7 @@ WAS_USER_PWD=wasadmin_password
 BACKUP_DIR=C:\\sklmv40_backup
 ```
 
-### Sample backup.properties - Windows (GKLM 5.0)
+### Windows (GKLM 5.0) - Sample backup.properties 
 
 ```properties
 WAS_HOME=C:\\Program Files (x86)\\IBM\\WebSphere\\Liberty
@@ -126,29 +126,7 @@ WAS_USER_PWD=wasadmin_password
 BACKUP_DIR=C:\\sklmv40_backup
 ```
 
-### Sample backup.properties - Linux (GKLM 5.1)
-
-```properties
-WAS_HOME=/opt/IBM/WebSphere/Liberty
-JAVA_HOME=/opt/IBM/WebSphere/Liberty/java/21.0
-BACKUP_PASSWORD=passw0rd123
-DB_PASSWORD=sklmdb2_password
-WAS_USER_PWD=wasadmin_password
-BACKUP_DIR=/sklmv40_backup
-```
-
-### Sample backup.properties - Linux (GKLM 5.0)
-
-```properties
-WAS_HOME=/opt/IBM/WebSphere/Liberty
-JAVA_HOME=/opt/IBM/WebSphere/Liberty/java/8.0
-BACKUP_PASSWORD=passw0rd123
-DB_PASSWORD=sklmdb2_password
-WAS_USER_PWD=wasadmin_password
-BACKUP_DIR=/sklmv40_backup
-```
-
-### Windows Path Format Examples
+#### Windows Path Format Examples
 
 Use either of the following formats:
 
@@ -161,6 +139,30 @@ or
 ```text
 C:/sklmv40_backup
 ```
+
+###  Linux (GKLM 5.1) - Sample backup.properties
+
+```properties
+WAS_HOME=/opt/IBM/WebSphere/Liberty
+JAVA_HOME=/opt/IBM/WebSphere/Liberty/java/21.0
+BACKUP_PASSWORD=passw0rd123
+DB_PASSWORD=sklmdb2_password
+WAS_USER_PWD=wasadmin_password
+BACKUP_DIR=/sklmv40_backup
+```
+
+###  Linux (GKLM 5.0) - Sample backup.properties
+
+```properties
+WAS_HOME=/opt/IBM/WebSphere/Liberty
+JAVA_HOME=/opt/IBM/WebSphere/Liberty/java/8.0
+BACKUP_PASSWORD=passw0rd123
+DB_PASSWORD=sklmdb2_password
+WAS_USER_PWD=wasadmin_password
+BACKUP_DIR=/sklmv40_backup
+```
+
+
 
 ---
 
@@ -263,7 +265,7 @@ Locate the restore utility directory.
 SKLM_INSTALL_HOME\migration\utilities\sklmv##
 ```
 
-Example:
+
 
 ```text
 C:\Program Files\IBM\SKLMV50\migration\utilities\sklmv50
@@ -275,7 +277,7 @@ C:\Program Files\IBM\SKLMV50\migration\utilities\sklmv50
 SKLM_INSTALL_HOME/migration/utilities/sklmv##
 ```
 
-Example:
+
 
 ```text
 /opt/IBM/SKLMV50/migration/utilities/sklmv50
