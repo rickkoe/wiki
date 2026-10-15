@@ -2,7 +2,7 @@
 title: GKLM Backup & Restore Migration Procedure
 description: 
 published: true
-date: 2026-10-15T20:30:56.975Z
+date: 2026-10-15T20:40:22.351Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-15T20:25:53.962Z
@@ -432,3 +432,4 @@ reboot
 # Post-Restore Recommendation
 
 For security reasons
+> **Note:** For greater security, change the IBM Guardium Key Lifecycle Manager user password soon after the data migration process.
