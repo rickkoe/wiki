@@ -2,38 +2,31 @@
 title: FlashSystem Ports for Firewall Rules
 description: 
 published: true
-date: 2026-11-03T19:35:06.690Z
+date: 2026-11-03T19:45:05.563Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-03T19:35:06.690Z
 ---
 
-| Service                                               | Direction | Protocol | Port  | Requirement |
-|-------------------------------------------------------|-----------|----------|-------|-------------|
-| Email (SMTP) notification and inventory reports       | Outbound  | TCP      | 25    | ⚪ Optional |
-| SNMP event notification                               | Outbound  | UDP      | 162   | ⚪ Optional |
-| Syslog event notification                             | Outbound  | TCP      | 6514  | ⚪ Optional |
-| Syslog event notification                             | Outbound  | UDP      | 514   | ⚪ Optional |
-| IPv4 DHCP (Node service address)                      | Outbound  | UDP      | 68    | ⚪ Optional |
-| IPv6 DHCP (Node service address)                      | Outbound  | UDP      | 547   | ⚪ Optional |
-| Network Time Server (NTP)                             | Outbound  | UDP      | 123   | ⚪ Optional |
-| <span style="color:red"><b>SSH for Command-Line Interface (CLI) access</b></span> | Inbound | TCP | 22 | 🔴 Required |
-| HTTP to HTTPS redirect for GUI access                 | Inbound   | TCP      | 80    | ⚪ Optional |
-| <span style="color:red"><b>HTTPS redirect for GUI access</b></span> | Inbound | TCP | 443 | 🔴 Required |
-| HTTP to HTTPS redirect for GUI access                 | Inbound   | TCP      | 8080  | ⚪ Optional |
-| <span style="color:red"><b>HTTPS for GUI access</b></span> | Inbound | TCP | 8443 | 🔴 Required |
-| Remote user authentication service (HTTP)            | Outbound  | TCP      | 16310 | ⚪ Optional |
-| Remote user authentication service (HTTPS)           | Outbound  | TCP      | 16311 | ⚪ Optional |
-| Remote user authentication service (LDAP)            | Outbound  | TCP      | 389   | ⚪ Optional |
-| iSCSI                                                 | Inbound   | TCP      | 3260  | ⚪ Optional |
-| iSCSI iSNS                                            | Outbound  | TCP      | 3260  | ⚪ Optional |
-| IP Partnership management IP communication           | Inbound   | TCP      | 3260  | ⚪ Optional |
-| IP Partnership management IP communication           | Outbound  | TCP      | 3260  | ⚪ Optional |
-| Long-distance partnerships using TCP data path connections | Inbound | TCP | 3265 | ⚪ Optional |
-| Long-distance partnerships using TCP data path connections | Outbound | TCP | 3265 | ⚪ Optional |
-| Ethernet Clustering data path connections            | Inbound   | TCP      | 21455 | ⚪ Optional |
-| Ethernet Clustering data path connections            | Outbound  | TCP      | 21456 | ⚪ Optional |
-| Short-distance partnerships using RDMA data path connections | Inbound | TCP | 3265 | ⚪ Optional |
-| Short-distance partnerships using RDMA data path connections | Outbound | TCP | 3265 | ⚪ Optional |
-| VASA Provider                                         | Inbound   | TCP      | 8440  | ⚪ Optional |
-| RESTful API (HTTPS)                                   | Inbound   | TCP      | 7443  | ⚪ Optional |
+| Service | Direction | Protocol | Port | Requirement |
+|----------|------------|----------|------|-------------|
+| Email (SMTP) Notification & Inventory Reports | Outbound | TCP | 25 | ⚪ Optional |
+| 🚨 SSH Command-Line Interface (CLI) Access | Inbound | TCP | 22 | 🔴 Required |
+| HTTP to HTTPS Redirect (GUI) | Inbound | TCP | 80 | ⚪ Optional |
+| Network Time Server (NTP) | Outbound | UDP | 123 | ⚪ Optional |
+| SNMP Event Notifications | Outbound | UDP | 162 | ⚪ Optional |
+| Remote User Authentication (LDAP) | Outbound | TCP | 389 | ⚪ Optional |
+| 🚨 HTTPS Redirect (GUI) | Inbound | TCP | 443 | 🔴 Required |
+| Syslog Event Notifications | Outbound | UDP | 514 | ⚪ Optional |
+| IPv4 DHCP (Node Service Address) | Outbound | UDP | 68 | ⚪ Optional |
+| Syslog Event Notifications (Secure Syslog) | Outbound | TCP | 6514 | ⚪ Optional |
+| RESTful API (HTTPS) | Inbound | TCP | 7443 | ⚪ Optional |
+| HTTP to HTTPS Redirect (Alternate GUI Port) | Inbound | TCP | 8080 | ⚪ Optional |
+| VASA Provider | Inbound | TCP | 8440 | ⚪ Optional |
+| 🚨 HTTPS Management GUI Access | Inbound | TCP | 8443 | 🔴 Required |
+| Remote User Authentication Service (HTTP) | Outbound | TCP | 16310 | ⚪ Optional |
+| Remote User Authentication Service (HTTPS) | Outbound | TCP | 16311 | ⚪ Optional |
+| Ethernet Clustering | Bidirectional | TCP | 21455-21456 | ⚪ Optional |
+| iSCSI / iSNS / IP Partnership Management | Bidirectional | TCP | 3260 | ⚪ Optional |
+| Partnership Replication Traffic (TCP and RDMA-based Partnerships) | Bidirectional | TCP | 3265 | ⚪ Optional |
+| IPv6 DHCP (Node Service Address) | Outbound | UDP | 547 | ⚪ Optional |
