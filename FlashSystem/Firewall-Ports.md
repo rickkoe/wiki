@@ -2,7 +2,7 @@
 title: FlashSystem Ports for Firewall Rules
 description: 
 published: true
-date: 2026-11-03T19:45:05.563Z
+date: 2026-11-03T21:19:04.469Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-03T19:35:06.690Z
@@ -12,13 +12,16 @@ dateCreated: 2026-11-03T19:35:06.690Z
 |----------|------------|----------|------|-------------|
 | Email (SMTP) Notification & Inventory Reports | Outbound | TCP | 25 | ⚪ Optional |
 | 🚨 SSH Command-Line Interface (CLI) Access | Inbound | TCP | 22 | 🔴 Required |
+| IPv4 DHCP (Node Service Address) | Outbound | UDP | 68 | ⚪ Optional |
 | HTTP to HTTPS Redirect (GUI) | Inbound | TCP | 80 | ⚪ Optional |
 | Network Time Server (NTP) | Outbound | UDP | 123 | ⚪ Optional |
 | SNMP Event Notifications | Outbound | UDP | 162 | ⚪ Optional |
 | Remote User Authentication (LDAP) | Outbound | TCP | 389 | ⚪ Optional |
 | 🚨 HTTPS Redirect (GUI) | Inbound | TCP | 443 | 🔴 Required |
 | Syslog Event Notifications | Outbound | UDP | 514 | ⚪ Optional |
-| IPv4 DHCP (Node Service Address) | Outbound | UDP | 68 | ⚪ Optional |
+| IPv6 DHCP (Node Service Address) | Outbound | UDP | 547 | ⚪ Optional |
+| iSCSI / iSNS / IP Partnership Management | Bidirectional | TCP | 3260 | ⚪ Optional |
+| Partnership Replication Traffic (TCP and RDMA-based Partnerships) | Bidirectional | TCP | 3265 | ⚪ Optional |
 | Syslog Event Notifications (Secure Syslog) | Outbound | TCP | 6514 | ⚪ Optional |
 | RESTful API (HTTPS) | Inbound | TCP | 7443 | ⚪ Optional |
 | HTTP to HTTPS Redirect (Alternate GUI Port) | Inbound | TCP | 8080 | ⚪ Optional |
@@ -27,6 +30,4 @@ dateCreated: 2026-11-03T19:35:06.690Z
 | Remote User Authentication Service (HTTP) | Outbound | TCP | 16310 | ⚪ Optional |
 | Remote User Authentication Service (HTTPS) | Outbound | TCP | 16311 | ⚪ Optional |
 | Ethernet Clustering | Bidirectional | TCP | 21455-21456 | ⚪ Optional |
-| iSCSI / iSNS / IP Partnership Management | Bidirectional | TCP | 3260 | ⚪ Optional |
-| Partnership Replication Traffic (TCP and RDMA-based Partnerships) | Bidirectional | TCP | 3265 | ⚪ Optional |
-| IPv6 DHCP (Node Service Address) | Outbound | UDP | 547 | ⚪ Optional |
+
