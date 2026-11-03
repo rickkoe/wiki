@@ -1,8 +1,8 @@
 ---
-title: FlashSystem Security/ Firewall Ports
+title: FlashSystem Security / Firewall Rules (Ports)
 description: 
 published: true
-date: 2026-11-03T23:16:09.053Z
+date: 2026-11-03T23:16:41.766Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-03T19:35:06.690Z
