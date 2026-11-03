@@ -1,11 +1,18 @@
 ---
-title: FlashSystem Ports for Firewall Rules
+title: FlashSystem Security/ Firewall Ports
 description: 
 published: true
-date: 2026-11-03T21:19:04.469Z
+date: 2026-11-03T23:16:09.053Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-03T19:35:06.690Z
+---
+
+> [!IMPORTANT]
+> **Credential Security**
+>
+> Credentials used by IBM Copy Services Manager (CSM) to authenticate with IBM storage systems and external services are encrypted at rest within the CSM datastore, including datastore backups. Credentials are decrypted only for authentication operations and are transmitted exclusively over TLS-encrypted communications.
+
 ---
 
 | Service | Direction | Protocol | Port | Requirement |
