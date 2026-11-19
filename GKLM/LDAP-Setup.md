@@ -2,7 +2,7 @@
 title: LDAP Setup Using AD
 description: 
 published: true
-date: 2026-11-19T18:33:59.599Z
+date: 2026-11-19T18:36:55.132Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-19T18:33:59.599Z
@@ -10,7 +10,7 @@ dateCreated: 2026-11-19T18:33:59.599Z
 
 # GKLM LDAP Authentication with Active Directory
 
-**Environment**
+**Test Environment**
 
 - GKLM server: `rhel-gklm02.esilabs.com`
 - AD domain controller: `DC1.esilabs.com`
